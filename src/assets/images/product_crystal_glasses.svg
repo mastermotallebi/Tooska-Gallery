@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <rect width="600" height="450" fill="#F6F3EE"/>
+  <ellipse cx="245" cy="382" rx="95" ry="14" fill="#1A1815" fill-opacity="0.08"/>
+  <ellipse cx="400" cy="382" rx="52" ry="11" fill="#1A1815" fill-opacity="0.08"/>
+  <defs>
+    <linearGradient id="crystalGlass" x1="160" y1="80" x2="340" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.96"/>
+      <stop offset="55%" stop-color="#E7EEF0" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#CFDCE0" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+  <!-- Crystal Pitcher -->
+  <path d="M185 110 L300 110 C315 175 322 250 308 335 C304 358 286 372 242 372 C198 372 180 358 176 335 C162 250 170 175 185 110 Z" fill="url(#crystalGlass)" stroke="#9AB0B8" stroke-width="3"/>
+  <!-- Handle -->
+  <path d="M302 142 C352 142 356 268 308 274" stroke="#9AB0B8" stroke-width="11" stroke-linecap="round"/>
+  <path d="M302 142 C348 142 352 266 308 272" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-opacity="0.75"/>
+  <!-- Diamond Cut Facets on Pitcher -->
+  <path d="M192 230 L220 270 L194 315 M220 270 L255 230 L290 270 L255 315 Z" stroke="#859EA7" stroke-width="2" stroke-opacity="0.65"/>
+  <path d="M210 128 L200 210 M242 128 L242 215 M274 128 L284 210" stroke="#FFFFFF" stroke-width="3" stroke-opacity="0.7"/>
+  <ellipse cx="242" cy="110" rx="58" ry="12" fill="#F1F6F8" stroke="#9AB0B8" stroke-width="2.5"/>
+  <!-- Crystal Goblet -->
+  <path d="M362 175 L438 175 L428 258 C425 280 414 292 400 292 C386 292 375 280 372 258 Z" fill="url(#crystalGlass)" stroke="#9AB0B8" stroke-width="2.5"/>
+  <path d="M372 225 L400 258 L428 225 M382 255 L400 232 L418 255" stroke="#859EA7" stroke-width="1.8" stroke-opacity="0.65"/>
+  <rect x="394" y="292" width="12" height="72" rx="5" fill="#DCE6E9" stroke="#9AB0B8" stroke-width="2"/>
+  <ellipse cx="400" cy="368" rx="38" ry="9" fill="#E6EEF0" stroke="#9AB0B8" stroke-width="2.5"/>
+  <ellipse cx="400" cy="175" rx="38" ry="8" fill="#F4F8FA" stroke="#C89D54" stroke-width="2"/>
+</svg>

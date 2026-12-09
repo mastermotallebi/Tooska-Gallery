@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <rect width="600" height="450" fill="#F6F3EE"/>
+  <ellipse cx="300" cy="382" rx="125" ry="16" fill="#1A1815" fill-opacity="0.09"/>
+  <defs>
+    <linearGradient id="brassRod" x1="290" y1="70" x2="310" y2="375" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E7C98B"/>
+      <stop offset="50%" stop-color="#B8893A"/>
+      <stop offset="100%" stop-color="#8A621E"/>
+    </linearGradient>
+    <linearGradient id="ivoryPlate" x1="120" y1="260" x2="480" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="100%" stop-color="#EFE7D8"/>
+    </linearGradient>
+  </defs>
+  <!-- Center Gold Stand Stem -->
+  <rect x="293" y="102" width="14" height="260" rx="7" fill="url(#brassRod)"/>
+  <circle cx="300" cy="88" r="16" stroke="url(#brassRod)" stroke-width="7"/>
+  <!-- Pedestal Foot -->
+  <path d="M250 374 C260 352 280 344 300 344 C320 344 340 352 350 374 Z" fill="url(#brassRod)"/>
+  <!-- Bottom Large Porcelain Tier -->
+  <ellipse cx="300" cy="306" rx="176" ry="28" fill="#E3DAC9"/>
+  <ellipse cx="300" cy="298" rx="176" ry="26" fill="url(#ivoryPlate)" stroke="#C89D54" stroke-width="3"/>
+  <ellipse cx="300" cy="298" rx="154" ry="20" stroke="#D8B46E" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <!-- Top Smaller Porcelain Tier -->
+  <ellipse cx="300" cy="196" rx="122" ry="21" fill="#E3DAC9"/>
+  <ellipse cx="300" cy="190" rx="122" ry="19" fill="url(#ivoryPlate)" stroke="#C89D54" stroke-width="3"/>
+  <ellipse cx="300" cy="190" rx="102" ry="14" stroke="#D8B46E" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <!-- Gold Collar Accents -->
+  <ellipse cx="300" cy="190" rx="14" ry="4" fill="#9A7028"/>
+  <ellipse cx="300" cy="298" rx="16" ry="5" fill="#9A7028"/>
+</svg>

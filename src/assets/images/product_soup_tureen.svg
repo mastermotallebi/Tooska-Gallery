@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <rect width="600" height="450" fill="#F6F3EE"/>
+  <ellipse cx="300" cy="364" rx="170" ry="20" fill="#1A1815" fill-opacity="0.09"/>
+  <defs>
+    <linearGradient id="chinaIvory" x1="160" y1="120" x2="440" y2="350" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="65%" stop-color="#F6EFE2"/>
+      <stop offset="100%" stop-color="#E6DBC7"/>
+    </linearGradient>
+    <linearGradient id="goldRim" x1="200" y1="80" x2="400" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E8CA8E"/>
+      <stop offset="100%" stop-color="#A6792C"/>
+    </linearGradient>
+  </defs>
+  <!-- Porcelain Handles -->
+  <path d="M158 214 C118 205 112 248 158 252" stroke="#EDE4D4" stroke-width="14" stroke-linecap="round"/>
+  <path d="M158 214 C122 206 116 245 158 250" stroke="url(#goldRim)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M442 214 C482 205 488 248 442 252" stroke="#EDE4D4" stroke-width="14" stroke-linecap="round"/>
+  <path d="M442 214 C478 206 484 245 442 250" stroke="url(#goldRim)" stroke-width="3" stroke-linecap="round"/>
+  <!-- Pedestal Base -->
+  <path d="M235 352 C245 330 265 322 300 322 C335 322 355 330 365 352 Z" fill="url(#chinaIvory)" stroke="url(#goldRim)" stroke-width="2.5"/>
+  <!-- Tureen Bowl -->
+  <path d="M154 202 C154 295 208 334 300 334 C392 334 446 295 446 202 Z" fill="url(#chinaIvory)" stroke="#DFD4C0" stroke-width="2"/>
+  <path d="M164 218 C215 232 385 232 436 218" stroke="url(#goldRim)" stroke-width="3"/>
+  <path d="M174 236 C225 250 375 250 426 236" stroke="#C89D54" stroke-width="1.5" stroke-dasharray="4 6"/>
+  <!-- Lid -->
+  <path d="M150 202 C164 134 222 110 300 110 C378 110 436 134 450 202 Z" fill="url(#chinaIvory)" stroke="url(#goldRim)" stroke-width="3"/>
+  <path d="M180 176 C228 164 372 164 420 176" stroke="#C89D54" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <!-- Gold Finial -->
+  <ellipse cx="300" cy="110" rx="22" ry="7" fill="url(#goldRim)"/>
+  <path d="M286 104 C286 84 314 84 314 104 Z" fill="url(#goldRim)"/>
+</svg>

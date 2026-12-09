@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <rect width="600" height="450" fill="#F6F3EE"/>
+  <ellipse cx="300" cy="368" rx="195" ry="20" fill="#1A1815" fill-opacity="0.08"/>
+  <defs>
+    <linearGradient id="platterSurface" x1="110" y1="150" x2="490" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="100%" stop-color="#EFE7D8"/>
+    </linearGradient>
+    <linearGradient id="brassBase" x1="150" y1="300" x2="450" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E7C98B"/>
+      <stop offset="50%" stop-color="#B8893A"/>
+      <stop offset="100%" stop-color="#8A621E"/>
+    </linearGradient>
+  </defs>
+  <!-- Elevated Brass Frame Legs -->
+  <path d="M150 302 L140 352 M450 302 L460 352" stroke="url(#brassBase)" stroke-width="9" stroke-linecap="round"/>
+  <rect x="122" y="294" width="356" height="14" rx="7" fill="url(#brassBase)"/>
+  <!-- Oval Porcelain Platter -->
+  <ellipse cx="300" cy="276" rx="195" ry="44" fill="#E4DBC9"/>
+  <ellipse cx="300" cy="268" rx="195" ry="42" fill="url(#platterSurface)" stroke="#C89D54" stroke-width="3.5"/>
+  <ellipse cx="300" cy="268" rx="164" ry="30" stroke="#D8B46E" stroke-width="1.5"/>
+  <!-- Three Matching Appetizer Bowls on Platter -->
+  <g transform="translate(175, 200)">
+    <path d="M0 32 C4 62 24 72 52 72 C80 72 100 62 104 32 Z" fill="url(#platterSurface)" stroke="#DFD4C0" stroke-width="2"/>
+    <ellipse cx="52" cy="32" rx="52" ry="14" fill="#FFFDF9" stroke="#C89D54" stroke-width="2.5"/>
+  </g>
+  <g transform="translate(248, 178)">
+    <path d="M0 32 C4 62 24 72 52 72 C80 72 100 62 104 32 Z" fill="url(#platterSurface)" stroke="#DFD4C0" stroke-width="2"/>
+    <ellipse cx="52" cy="32" rx="52" ry="14" fill="#FFFDF9" stroke="#C89D54" stroke-width="2.5"/>
+  </g>
+  <g transform="translate(321, 200)">
+    <path d="M0 32 C4 62 24 72 52 72 C80 72 100 62 104 32 Z" fill="url(#platterSurface)" stroke="#DFD4C0" stroke-width="2"/>
+    <ellipse cx="52" cy="32" rx="52" ry="14" fill="#FFFDF9" stroke="#C89D54" stroke-width="2.5"/>
+  </g>
+</svg>
